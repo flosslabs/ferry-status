@@ -1,0 +1,1028 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-31T07:26:47+09:00",
+  "mode": "watch",
+  "routes": [
+    {
+      "id": "anei-taketomi",
+      "prefecture": "okinawa",
+      "region": "yaeyama",
+      "operator": {
+        "id": "anei",
+        "ja": "安栄観光",
+        "en": "Anei Kanko"
+      },
+      "route": {
+        "ja": "石垣〜竹富",
+        "en": "Ishigaki–Taketomi"
+      },
+      "sourceUrl": "https://aneikankou.co.jp/condition",
+      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "announcedAt": "2026-12-31T05:54:00+09:00",
+      "forecast": [],
+      "status": "operating",
+      "statusRaw": "通常運航。",
+      "inferred": false,
+      "note": {
+        "ja": "通常運航。",
+        "en": null
+      },
+      "departures": [
+        {
+          "time": "07:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "09:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "10:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "11:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "12:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "―",
+          "label": "石垣発",
+          "status": "noservice"
+        },
+        {
+          "time": "15:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "16:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "17:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "07:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "09:20",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "10:20",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "11:20",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "12:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "14:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "15:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "16:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "17:50",
+          "label": "竹富発",
+          "status": "operating"
+        }
+      ]
+    },
+    {
+      "id": "anei-kohama",
+      "prefecture": "okinawa",
+      "region": "yaeyama",
+      "operator": {
+        "id": "anei",
+        "ja": "安栄観光",
+        "en": "Anei Kanko"
+      },
+      "route": {
+        "ja": "石垣〜小浜",
+        "en": "Ishigaki–Kohama"
+      },
+      "sourceUrl": "https://aneikankou.co.jp/condition",
+      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "announcedAt": "2026-12-31T05:54:00+09:00",
+      "forecast": [],
+      "status": "operating",
+      "statusRaw": "通常運航。",
+      "inferred": false,
+      "note": {
+        "ja": "通常運航。",
+        "en": null
+      },
+      "departures": [
+        {
+          "time": "09:40",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "11:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "14:50",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "16:20",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "10:20",
+          "label": "小浜発",
+          "status": "operating"
+        },
+        {
+          "time": "11:40",
+          "label": "小浜発",
+          "status": "operating"
+        },
+        {
+          "time": "15:30",
+          "label": "小浜発",
+          "status": "operating"
+        },
+        {
+          "time": "17:00",
+          "label": "小浜発",
+          "status": "operating"
+        }
+      ]
+    },
+    {
+      "id": "anei-kuroshima",
+      "prefecture": "okinawa",
+      "region": "yaeyama",
+      "operator": {
+        "id": "anei",
+        "ja": "安栄観光",
+        "en": "Anei Kanko"
+      },
+      "route": {
+        "ja": "石垣〜黒島",
+        "en": "Ishigaki–Kuroshima"
+      },
+      "sourceUrl": "https://aneikankou.co.jp/condition",
+      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "announcedAt": "2026-12-31T05:54:00+09:00",
+      "forecast": [],
+      "status": "operating",
+      "statusRaw": "通常運航。",
+      "inferred": false,
+      "note": {
+        "ja": "通常運航。",
+        "en": null
+      },
+      "departures": [
+        {
+          "time": "08:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "13:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "16:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "08:40",
+          "label": "黒島発",
+          "status": "operating"
+        },
+        {
+          "time": "14:10",
+          "label": "黒島発",
+          "status": "operating"
+        },
+        {
+          "time": "16:40",
+          "label": "黒島発",
+          "status": "operating"
+        }
+      ]
+    },
+    {
+      "id": "anei-ohara",
+      "prefecture": "okinawa",
+      "region": "yaeyama",
+      "operator": {
+        "id": "anei",
+        "ja": "安栄観光",
+        "en": "Anei Kanko"
+      },
+      "route": {
+        "ja": "石垣〜西表大原",
+        "en": "Ishigaki–Ohara"
+      },
+      "sourceUrl": "https://aneikankou.co.jp/condition",
+      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "announcedAt": "2026-12-31T05:54:00+09:00",
+      "forecast": [],
+      "status": "operating",
+      "statusRaw": "通常運航。",
+      "inferred": false,
+      "note": {
+        "ja": "通常運航。 busは、上原航路欠航時「大原港⇔上原・白浜方面」間の接続バスがある便になります。 接続バスの座席には限りがあり、ご希望の皆様をご案内出来ない場合がございますので予めご了承下さいますようお願い致します。 安栄観光西表島接続バスのご案内 大原港→上原港・白浜港へのご移動は竹富町貸切バスの運行もございます。詳しくはこちら",
+        "en": null
+      },
+      "departures": [
+        {
+          "time": "07:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "08:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "13:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "16:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "―",
+          "label": "石垣発",
+          "status": "noservice"
+        },
+        {
+          "time": "08:30",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "09:30",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "14:00",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "17:00",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "―",
+          "label": "大原発",
+          "status": "noservice"
+        }
+      ]
+    },
+    {
+      "id": "anei-uehara",
+      "prefecture": "okinawa",
+      "region": "yaeyama",
+      "operator": {
+        "id": "anei",
+        "ja": "安栄観光",
+        "en": "Anei Kanko"
+      },
+      "route": {
+        "ja": "石垣〜西表上原",
+        "en": "Ishigaki–Uehara"
+      },
+      "sourceUrl": "https://aneikankou.co.jp/condition",
+      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "announcedAt": "2026-12-31T05:54:00+09:00",
+      "forecast": [],
+      "status": "suspended",
+      "statusRaw": "海上時化の為、全便欠航。",
+      "inferred": false,
+      "note": {
+        "ja": "海上時化の為、全便欠航。 【安栄観光ホームページより事前購入いただいていたお客様】 欠航の為、ご予約は自動キャンセル（払い戻し）となります。 大原航路へのご予約振替にはなりませんのでご注意ください。 大原港（接続バス利用で上原港へ移動される場合を含む）へご移動の際は改めて安栄観光カウンターで乗船券をご購入下さいますようお願いいたします。 船舶や接続バスの座席数には限りがございます。ご希望の皆様をご案内出来ない場合がございますので予めご了承下さいますようお願い致します。",
+        "en": null
+      },
+      "departures": [
+        {
+          "time": "07:30",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "08:30",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "13:30",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "16:00",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "08:30",
+          "label": "上原発",
+          "status": "suspended"
+        },
+        {
+          "time": "09:30",
+          "label": "上原発",
+          "status": "suspended"
+        },
+        {
+          "time": "14:30",
+          "label": "上原発",
+          "status": "suspended"
+        },
+        {
+          "time": "17:15",
+          "label": "上原発",
+          "status": "suspended"
+        }
+      ]
+    },
+    {
+      "id": "anei-hatoma",
+      "prefecture": "okinawa",
+      "region": "yaeyama",
+      "operator": {
+        "id": "anei",
+        "ja": "安栄観光",
+        "en": "Anei Kanko"
+      },
+      "route": {
+        "ja": "石垣〜鳩間",
+        "en": "Ishigaki–Hatoma"
+      },
+      "sourceUrl": "https://aneikankou.co.jp/condition",
+      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "announcedAt": "2026-12-31T05:54:00+09:00",
+      "forecast": [],
+      "status": "suspended",
+      "statusRaw": "海上時化の為、全便欠航。",
+      "inferred": false,
+      "note": {
+        "ja": "海上時化の為、全便欠航。",
+        "en": null
+      },
+      "departures": [
+        {
+          "time": "08:30",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "16:00",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "09:45",
+          "label": "鳩間発",
+          "status": "suspended"
+        },
+        {
+          "time": "16:55",
+          "label": "鳩間発",
+          "status": "suspended"
+        }
+      ]
+    },
+    {
+      "id": "anei-hateruma",
+      "prefecture": "okinawa",
+      "region": "yaeyama",
+      "operator": {
+        "id": "anei",
+        "ja": "安栄観光",
+        "en": "Anei Kanko"
+      },
+      "route": {
+        "ja": "石垣〜波照間",
+        "en": "Ishigaki–Hateruma"
+      },
+      "sourceUrl": "https://aneikankou.co.jp/condition",
+      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "announcedAt": "2026-12-31T05:54:00+09:00",
+      "forecast": [],
+      "status": "operating",
+      "statusRaw": "高速船、通常運航。",
+      "inferred": false,
+      "note": {
+        "ja": "高速船、通常運航。（「ぱいじま2」での運航） 貨客船、「フェリーはてるま２」本日運休。 ※「フェリーはてるま2」本日及び、1/2（土）は運休となります。",
+        "en": null
+      },
+      "departures": [
+        {
+          "time": "08:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "14:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "09:50",
+          "label": "波照間発",
+          "status": "operating"
+        },
+        {
+          "time": "16:20",
+          "label": "波照間発",
+          "status": "operating"
+        }
+      ]
+    },
+    {
+      "id": "ykf-taketomi",
+      "prefecture": "okinawa",
+      "region": "yaeyama",
+      "operator": {
+        "id": "ykf",
+        "ja": "八重山観光フェリー",
+        "en": "Yaeyama Kanko Ferry"
+      },
+      "route": {
+        "ja": "石垣〜竹富",
+        "en": "Ishigaki–Taketomi"
+      },
+      "sourceUrl": "http://yaeyama.co.jp/operation.html",
+      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "announcedAt": null,
+      "forecast": [],
+      "status": "operating",
+      "statusRaw": "石垣発: ◯ ◯ ◯ ◯ ◯ ◯ ◯ ◯ ◯ ◯ / 竹富発: ◯ ◯ ◯ ◯ ◯ ◯ ◯ ◯ ◯ ◯",
+      "inferred": false,
+      "note": null,
+      "departures": [
+        {
+          "time": "07:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "07:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "08:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "08:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "09:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "09:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "10:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "10:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "11:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "11:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "13:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "13:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "14:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "14:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "15:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "15:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "16:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "16:20",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "17:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "17:50",
+          "label": "竹富発",
+          "status": "operating"
+        }
+      ]
+    },
+    {
+      "id": "ykf-kohama",
+      "prefecture": "okinawa",
+      "region": "yaeyama",
+      "operator": {
+        "id": "ykf",
+        "ja": "八重山観光フェリー",
+        "en": "Yaeyama Kanko Ferry"
+      },
+      "route": {
+        "ja": "石垣〜小浜",
+        "en": "Ishigaki–Kohama"
+      },
+      "sourceUrl": "http://yaeyama.co.jp/operation.html",
+      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "announcedAt": null,
+      "forecast": [],
+      "status": "operating",
+      "statusRaw": "石垣発: ◯ ◯ ◯ ◯ ◯ ◯ / 小浜発: ◯ ◯ ◯ ◯ ◯ ◯",
+      "inferred": false,
+      "note": null,
+      "departures": [
+        {
+          "time": "07:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "08:10",
+          "label": "小浜発",
+          "status": "operating"
+        },
+        {
+          "time": "09:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "09:40",
+          "label": "小浜発",
+          "status": "operating"
+        },
+        {
+          "time": "10:15",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "10:55",
+          "label": "小浜発",
+          "status": "operating"
+        },
+        {
+          "time": "14:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "14:40",
+          "label": "小浜発",
+          "status": "operating"
+        },
+        {
+          "time": "16:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "16:40",
+          "label": "小浜発",
+          "status": "operating"
+        },
+        {
+          "time": "17:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "17:40",
+          "label": "小浜発",
+          "status": "operating"
+        }
+      ]
+    },
+    {
+      "id": "ykf-kuroshima",
+      "prefecture": "okinawa",
+      "region": "yaeyama",
+      "operator": {
+        "id": "ykf",
+        "ja": "八重山観光フェリー",
+        "en": "Yaeyama Kanko Ferry"
+      },
+      "route": {
+        "ja": "石垣〜黒島",
+        "en": "Ishigaki–Kuroshima"
+      },
+      "sourceUrl": "http://yaeyama.co.jp/operation.html",
+      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "announcedAt": null,
+      "forecast": [],
+      "status": "operating",
+      "statusRaw": "石垣発: ◯ ◯ ◯ / 黒島発: ◯ ◯ ◯",
+      "inferred": false,
+      "note": null,
+      "departures": [
+        {
+          "time": "08:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "09:10",
+          "label": "黒島発",
+          "status": "operating"
+        },
+        {
+          "time": "11:45",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "12:25",
+          "label": "黒島発",
+          "status": "operating"
+        },
+        {
+          "time": "16:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "17:10",
+          "label": "黒島発",
+          "status": "operating"
+        }
+      ]
+    },
+    {
+      "id": "ykf-ohara",
+      "prefecture": "okinawa",
+      "region": "yaeyama",
+      "operator": {
+        "id": "ykf",
+        "ja": "八重山観光フェリー",
+        "en": "Yaeyama Kanko Ferry"
+      },
+      "route": {
+        "ja": "石垣〜西表大原",
+        "en": "Ishigaki–Ohara"
+      },
+      "sourceUrl": "http://yaeyama.co.jp/operation.html",
+      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "announcedAt": null,
+      "forecast": [],
+      "status": "operating",
+      "statusRaw": "石垣発: ◯ ◯ ◯ ◯ ◯ ◯ / 大原発: ◯ ◯ ◯ ◯ ◯ ◯",
+      "inferred": false,
+      "note": null,
+      "departures": [
+        {
+          "time": "07:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "08:30",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "09:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "10:00",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "10:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "11:30",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "14:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "15:00",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "15:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "16:30",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "16:10",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "17:10",
+          "label": "大原発",
+          "status": "operating"
+        }
+      ]
+    },
+    {
+      "id": "ykf-uehara",
+      "prefecture": "okinawa",
+      "region": "yaeyama",
+      "operator": {
+        "id": "ykf",
+        "ja": "八重山観光フェリー",
+        "en": "Yaeyama Kanko Ferry"
+      },
+      "route": {
+        "ja": "石垣〜西表上原",
+        "en": "Ishigaki–Uehara"
+      },
+      "sourceUrl": "http://yaeyama.co.jp/operation.html",
+      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "announcedAt": null,
+      "forecast": [],
+      "status": "suspended",
+      "statusRaw": "石垣発: ✕ ✕ ✕ ✕ / 上原発: ✕ ✕ ✕ ✕",
+      "inferred": false,
+      "note": {
+        "ja": "■本日12月31日(木)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります ＞＞上原航路欠航時の上原港への行き方＜＜",
+        "en": null
+      },
+      "departures": [
+        {
+          "time": "08:00",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "09:00",
+          "label": "上原発",
+          "status": "suspended"
+        },
+        {
+          "time": "11:00",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "12:00",
+          "label": "上原発",
+          "status": "suspended"
+        },
+        {
+          "time": "13:30",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "14:30",
+          "label": "上原発",
+          "status": "suspended"
+        },
+        {
+          "time": "15:45",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "17:05",
+          "label": "上原発",
+          "status": "suspended"
+        }
+      ]
+    },
+    {
+      "id": "ykf-hatoma",
+      "prefecture": "okinawa",
+      "region": "yaeyama",
+      "operator": {
+        "id": "ykf",
+        "ja": "八重山観光フェリー",
+        "en": "Yaeyama Kanko Ferry"
+      },
+      "route": {
+        "ja": "石垣〜鳩間",
+        "en": "Ishigaki–Hatoma"
+      },
+      "sourceUrl": "http://yaeyama.co.jp/operation.html",
+      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "announcedAt": null,
+      "forecast": [],
+      "status": "suspended",
+      "statusRaw": "石垣発: ✕ ✕ / 鳩間発: ✕ ✕",
+      "inferred": false,
+      "note": {
+        "ja": "■本日12月31日(木)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
+        "en": null
+      },
+      "departures": [
+        {
+          "time": "08:00",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "09:20",
+          "label": "鳩間発",
+          "status": "suspended"
+        },
+        {
+          "time": "15:45",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "16:40",
+          "label": "鳩間発",
+          "status": "suspended"
+        }
+      ]
+    },
+    {
+      "id": "ykf-uehara-hatoma",
+      "prefecture": "okinawa",
+      "region": "yaeyama",
+      "operator": {
+        "id": "ykf",
+        "ja": "八重山観光フェリー",
+        "en": "Yaeyama Kanko Ferry"
+      },
+      "route": {
+        "ja": "上原〜鳩間",
+        "en": "Uehara–Hatoma"
+      },
+      "sourceUrl": "http://yaeyama.co.jp/operation.html",
+      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "announcedAt": null,
+      "forecast": [],
+      "status": "suspended",
+      "statusRaw": "上原発: ✕ / 鳩間発: ✕",
+      "inferred": false,
+      "note": {
+        "ja": "■本日12月31日(木)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
+        "en": null
+      },
+      "departures": [
+        {
+          "time": "09:00",
+          "label": "上原発",
+          "status": "suspended"
+        },
+        {
+          "time": "16:40",
+          "label": "鳩間発",
+          "status": "suspended"
+        }
+      ]
+    },
+    {
+      "id": "iejima",
+      "prefecture": "okinawa",
+      "region": "main",
+      "operator": {
+        "id": "iejima",
+        "ja": "伊江村営フェリー",
+        "en": "Ie Village Ferry"
+      },
+      "route": {
+        "ja": "本部〜伊江島",
+        "en": "Motobu–Iejima"
+      },
+      "status": "operating",
+      "statusRaw": "本日（12/31）のフェリー運航：年末年始運航（上記時刻の通り）",
+      "inferred": true,
+      "note": {
+        "ja": "年末・年始運航（2026年12月31日~2027年1月3日)",
+        "en": null
+      },
+      "departures": [],
+      "forecast": [
+        {
+          "date": "2027-01-01",
+          "status": "caution",
+          "statusRaw": "※明日のフェリー運航予定:1月1日金曜日は強風及び海上時化の影響により、全便又は一部欠航が予想されます。明日の朝6時30分頃判断しお知らせいたします。(2026/12/31 am6:25)",
+          "note": null,
+          "decisionHint": "2027-01-01T06:30:00+09:00",
+          "confidence": "high",
+          "announcedAt": "2026-12-31T06:25:00+09:00"
+        },
+        {
+          "date": "2027-01-04",
+          "status": "operating",
+          "statusRaw": "※1月4日(月)からのフェリー運航は平常運航の1日4航海となりますので、時間のお間違えの無いようご乗船ください。",
+          "note": null,
+          "decisionHint": null,
+          "confidence": "high",
+          "announcedAt": null
+        }
+      ],
+      "sourceUrl": "https://www.iejima.org/",
+      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "announcedAt": null
+    }
+  ]
+}

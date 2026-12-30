@@ -1,0 +1,50 @@
+name: scrape-watch
+
+on:
+  schedule:
+    - cron: "0 * * * *" # 毎時。実行要否はスクレイパー内で判定（通常時は数秒で終了）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    outputs:
+      ran: ${{ steps.scrape.outputs.ran }}
+    env:
+      COREPACK_ENABLE_DOWNLOAD_PROMPT: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Enable pnpm via corepack
+        run: corepack enable
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+      - name: Scrape (watch mode; early-exits when idle)
+        id: scrape
+        run: pnpm -C scraper run scrape -- --mode watch
+      - name: Commit data when meaningfully changed
+        run: node scripts/commit-data.mjs
+      - name: Upload data artifact (fresh data for deploy)
+        if: steps.scrape.outputs.ran == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: ferry-data
+          path: data/
+
+  deploy:
+    needs: scrape
+    if: needs.scrape.outputs.ran == 'true'
+    uses: ./.github/workflows/_deploy.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

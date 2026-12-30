@@ -1,0 +1,17 @@
+{
+  "name": "ferry-status",
+  "private": true,
+  "version": "0.1.0",
+  "description": "離島フェリー運航状況アグリゲータ（GitHub Pages 向け）",
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "scrape": "corepack pnpm -C scraper run scrape",
+    "scrape:local": "corepack pnpm -C scraper run scrape -- --mode local",
+    "test": "corepack pnpm -C scraper run test",
+    "typecheck": "corepack pnpm -C scraper run typecheck && corepack pnpm -C web run typecheck",
+    "build": "corepack pnpm -C web run build"
+  }
+}
