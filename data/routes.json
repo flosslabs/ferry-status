@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T07:26:47+09:00",
+  "generatedAt": "2026-12-31T12:32:23+09:00",
   "mode": "watch",
   "routes": [
     {
@@ -17,8 +17,8 @@
         "en": "Ishigaki–Taketomi"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2026-12-31T07:26:47+09:00",
-      "announcedAt": "2026-12-31T05:54:00+09:00",
+      "checkedAt": "2026-12-31T12:32:23+09:00",
+      "announcedAt": "2026-12-31T11:44:00+09:00",
       "forecast": [],
       "status": "operating",
       "statusRaw": "通常運航。",
@@ -134,8 +134,8 @@
         "en": "Ishigaki–Kohama"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2026-12-31T07:26:47+09:00",
-      "announcedAt": "2026-12-31T05:54:00+09:00",
+      "checkedAt": "2026-12-31T12:32:23+09:00",
+      "announcedAt": "2026-12-31T11:44:00+09:00",
       "forecast": [],
       "status": "operating",
       "statusRaw": "通常運航。",
@@ -201,8 +201,8 @@
         "en": "Ishigaki–Kuroshima"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2026-12-31T07:26:47+09:00",
-      "announcedAt": "2026-12-31T05:54:00+09:00",
+      "checkedAt": "2026-12-31T12:32:23+09:00",
+      "announcedAt": "2026-12-31T11:44:00+09:00",
       "forecast": [],
       "status": "operating",
       "statusRaw": "通常運航。",
@@ -258,8 +258,8 @@
         "en": "Ishigaki–Ohara"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2026-12-31T07:26:47+09:00",
-      "announcedAt": "2026-12-31T05:54:00+09:00",
+      "checkedAt": "2026-12-31T12:32:23+09:00",
+      "announcedAt": "2026-12-31T11:44:00+09:00",
       "forecast": [],
       "status": "operating",
       "statusRaw": "通常運航。",
@@ -335,8 +335,8 @@
         "en": "Ishigaki–Uehara"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2026-12-31T07:26:47+09:00",
-      "announcedAt": "2026-12-31T05:54:00+09:00",
+      "checkedAt": "2026-12-31T12:32:23+09:00",
+      "announcedAt": "2026-12-31T11:44:00+09:00",
       "forecast": [],
       "status": "suspended",
       "statusRaw": "海上時化の為、全便欠航。",
@@ -402,8 +402,8 @@
         "en": "Ishigaki–Hatoma"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2026-12-31T07:26:47+09:00",
-      "announcedAt": "2026-12-31T05:54:00+09:00",
+      "checkedAt": "2026-12-31T12:32:23+09:00",
+      "announcedAt": "2026-12-31T11:44:00+09:00",
       "forecast": [],
       "status": "suspended",
       "statusRaw": "海上時化の為、全便欠航。",
@@ -449,14 +449,14 @@
         "en": "Ishigaki–Hateruma"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2026-12-31T07:26:47+09:00",
-      "announcedAt": "2026-12-31T05:54:00+09:00",
+      "checkedAt": "2026-12-31T12:32:23+09:00",
+      "announcedAt": "2026-12-31T11:44:00+09:00",
       "forecast": [],
       "status": "operating",
       "statusRaw": "高速船、通常運航。",
       "inferred": false,
       "note": {
-        "ja": "高速船、通常運航。（「ぱいじま2」での運航） 貨客船、「フェリーはてるま２」本日運休。 ※「フェリーはてるま2」本日及び、1/2（土）は運休となります。",
+        "ja": "高速船、通常運航。（「ぱいじま2」での運航） ※明日（1/1）は海上時化の為、運航未定便や欠航便が出るおそれがございます。 貨客船、「フェリーはてるま２」本日運休。 ※「フェリーはてるま2」1/2（土）は運休となります。",
         "en": null
       },
       "departures": [
@@ -496,7 +496,7 @@
         "en": "Ishigaki–Taketomi"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "checkedAt": "2026-12-31T12:32:23+09:00",
       "announcedAt": null,
       "forecast": [],
       "status": "operating",
@@ -620,7 +620,7 @@
         "en": "Ishigaki–Kohama"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "checkedAt": "2026-12-31T12:32:23+09:00",
       "announcedAt": null,
       "forecast": [],
       "status": "operating",
@@ -704,7 +704,7 @@
         "en": "Ishigaki–Kuroshima"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "checkedAt": "2026-12-31T12:32:23+09:00",
       "announcedAt": null,
       "forecast": [],
       "status": "operating",
@@ -758,7 +758,7 @@
         "en": "Ishigaki–Ohara"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "checkedAt": "2026-12-31T12:32:23+09:00",
       "announcedAt": null,
       "forecast": [],
       "status": "operating",
@@ -842,14 +842,24 @@
         "en": "Ishigaki–Uehara"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "checkedAt": "2026-12-31T12:32:23+09:00",
       "announcedAt": null,
-      "forecast": [],
+      "forecast": [
+        {
+          "date": "2027-01-01",
+          "status": "suspended",
+          "statusRaw": "■明日1月1日(金)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
+          "note": null,
+          "decisionHint": null,
+          "confidence": "high",
+          "announcedAt": null
+        }
+      ],
       "status": "suspended",
       "statusRaw": "石垣発: ✕ ✕ ✕ ✕ / 上原発: ✕ ✕ ✕ ✕",
       "inferred": false,
       "note": {
-        "ja": "■本日12月31日(木)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります ＞＞上原航路欠航時の上原港への行き方＜＜",
+        "ja": "■本日12月31日(木)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります ■明日1月1日(金)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります ＞＞上原航路欠航時の上原港への行き方＜＜",
         "en": null
       },
       "departures": [
@@ -909,14 +919,24 @@
         "en": "Ishigaki–Hatoma"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "checkedAt": "2026-12-31T12:32:23+09:00",
       "announcedAt": null,
-      "forecast": [],
+      "forecast": [
+        {
+          "date": "2027-01-01",
+          "status": "suspended",
+          "statusRaw": "■明日1月1日(金)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
+          "note": null,
+          "decisionHint": null,
+          "confidence": "high",
+          "announcedAt": null
+        }
+      ],
       "status": "suspended",
       "statusRaw": "石垣発: ✕ ✕ / 鳩間発: ✕ ✕",
       "inferred": false,
       "note": {
-        "ja": "■本日12月31日(木)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
+        "ja": "■本日12月31日(木)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります ■明日1月1日(金)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
         "en": null
       },
       "departures": [
@@ -956,14 +976,24 @@
         "en": "Uehara–Hatoma"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "checkedAt": "2026-12-31T12:32:23+09:00",
       "announcedAt": null,
-      "forecast": [],
+      "forecast": [
+        {
+          "date": "2027-01-01",
+          "status": "suspended",
+          "statusRaw": "■明日1月1日(金)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
+          "note": null,
+          "decisionHint": null,
+          "confidence": "high",
+          "announcedAt": null
+        }
+      ],
       "status": "suspended",
       "statusRaw": "上原発: ✕ / 鳩間発: ✕",
       "inferred": false,
       "note": {
-        "ja": "■本日12月31日(木)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
+        "ja": "■本日12月31日(木)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります ■明日1月1日(金)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
         "en": null
       },
       "departures": [
@@ -1021,7 +1051,7 @@
         }
       ],
       "sourceUrl": "https://www.iejima.org/",
-      "checkedAt": "2026-12-31T07:26:47+09:00",
+      "checkedAt": "2026-12-31T12:32:23+09:00",
       "announcedAt": null
     }
   ]
