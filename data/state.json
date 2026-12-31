@@ -1,8 +1,8 @@
 {
-  "mode": "watch",
-  "watchSince": "2026-12-31T07:21:40+09:00",
+  "mode": "normal",
+  "watchSince": null,
   "normalStreak": 0,
   "forecastPending": false,
-  "lastRunAt": "2027-01-01T00:59:17+09:00",
-  "lastTrigger": "scheduled"
+  "lastRunAt": "2027-01-01T05:29:03+09:00",
+  "lastTrigger": "watch"
 }
