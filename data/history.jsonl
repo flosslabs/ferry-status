@@ -36,3 +36,10 @@
 {"at":"2027-01-01T18:34:20+09:00","routeId":"ykf-uehara","from":"suspended","to":"unknown"}
 {"at":"2027-01-01T18:34:20+09:00","routeId":"ykf-hatoma","from":"suspended","to":"unknown"}
 {"at":"2027-01-01T18:34:20+09:00","routeId":"ykf-uehara-hatoma","from":"suspended","to":"unknown"}
+{"at":"2027-01-01T21:10:28+09:00","routeId":"ykf-taketomi","from":"unknown","to":"operating"}
+{"at":"2027-01-01T21:10:28+09:00","routeId":"ykf-kohama","from":"unknown","to":"operating"}
+{"at":"2027-01-01T21:10:28+09:00","routeId":"ykf-kuroshima","from":"unknown","to":"operating"}
+{"at":"2027-01-01T21:10:28+09:00","routeId":"ykf-ohara","from":"unknown","to":"operating"}
+{"at":"2027-01-01T21:10:28+09:00","routeId":"ykf-uehara","from":"unknown","to":"suspended"}
+{"at":"2027-01-01T21:10:28+09:00","routeId":"ykf-hatoma","from":"unknown","to":"suspended"}
+{"at":"2027-01-01T21:10:28+09:00","routeId":"ykf-uehara-hatoma","from":"unknown","to":"suspended"}
