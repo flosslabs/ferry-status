@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T07:44:51+09:00",
-  "mode": "normal",
+  "generatedAt": "2027-01-01T10:50:52+09:00",
+  "mode": "watch",
   "routes": [
     {
       "id": "anei-taketomi",
@@ -17,7 +17,7 @@
         "en": "Ishigaki–Taketomi"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-01T07:44:51+09:00",
+      "checkedAt": "2027-01-01T10:50:52+09:00",
       "announcedAt": "2027-01-01T06:45:00+09:00",
       "forecast": [],
       "status": "operating",
@@ -134,7 +134,7 @@
         "en": "Ishigaki–Kohama"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-01T07:44:51+09:00",
+      "checkedAt": "2027-01-01T10:50:52+09:00",
       "announcedAt": "2027-01-01T06:45:00+09:00",
       "forecast": [],
       "status": "operating",
@@ -201,7 +201,7 @@
         "en": "Ishigaki–Kuroshima"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-01T07:44:51+09:00",
+      "checkedAt": "2027-01-01T10:50:52+09:00",
       "announcedAt": "2027-01-01T06:45:00+09:00",
       "forecast": [],
       "status": "operating",
@@ -258,7 +258,7 @@
         "en": "Ishigaki–Ohara"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-01T07:44:51+09:00",
+      "checkedAt": "2027-01-01T10:50:52+09:00",
       "announcedAt": "2027-01-01T06:45:00+09:00",
       "forecast": [],
       "status": "operating",
@@ -335,7 +335,7 @@
         "en": "Ishigaki–Uehara"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-01T07:44:51+09:00",
+      "checkedAt": "2027-01-01T10:50:52+09:00",
       "announcedAt": "2027-01-01T06:45:00+09:00",
       "forecast": [],
       "status": "suspended",
@@ -402,7 +402,7 @@
         "en": "Ishigaki–Hatoma"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-01T07:44:51+09:00",
+      "checkedAt": "2027-01-01T10:50:52+09:00",
       "announcedAt": "2027-01-01T06:45:00+09:00",
       "forecast": [],
       "status": "suspended",
@@ -449,7 +449,7 @@
         "en": "Ishigaki–Hateruma"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-01T07:44:51+09:00",
+      "checkedAt": "2027-01-01T10:50:52+09:00",
       "announcedAt": "2027-01-01T06:45:00+09:00",
       "forecast": [],
       "status": "operating",
@@ -496,7 +496,7 @@
         "en": "Ishigaki–Taketomi"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-01T07:44:51+09:00",
+      "checkedAt": "2027-01-01T10:50:52+09:00",
       "announcedAt": null,
       "forecast": [],
       "status": "operating",
@@ -620,7 +620,7 @@
         "en": "Ishigaki–Kohama"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-01T07:44:51+09:00",
+      "checkedAt": "2027-01-01T10:50:52+09:00",
       "announcedAt": null,
       "forecast": [],
       "status": "operating",
@@ -704,7 +704,7 @@
         "en": "Ishigaki–Kuroshima"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-01T07:44:51+09:00",
+      "checkedAt": "2027-01-01T10:50:52+09:00",
       "announcedAt": null,
       "forecast": [],
       "status": "operating",
@@ -758,7 +758,7 @@
         "en": "Ishigaki–Ohara"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-01T07:44:51+09:00",
+      "checkedAt": "2027-01-01T10:50:52+09:00",
       "announcedAt": null,
       "forecast": [],
       "status": "operating",
@@ -842,14 +842,24 @@
         "en": "Ishigaki–Uehara"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-01T07:44:51+09:00",
+      "checkedAt": "2027-01-01T10:50:52+09:00",
       "announcedAt": null,
-      "forecast": [],
+      "forecast": [
+        {
+          "date": "2027-01-02",
+          "status": "suspended",
+          "statusRaw": "■明日1月2日(土)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
+          "note": null,
+          "decisionHint": null,
+          "confidence": "high",
+          "announcedAt": null
+        }
+      ],
       "status": "suspended",
       "statusRaw": "石垣発: ✕ ✕ ✕ ✕ / 上原発: ✕ ✕ ✕ ✕",
       "inferred": false,
       "note": {
-        "ja": "■本日1月1日(金)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります ＞＞上原航路欠航時の上原港への行き方＜＜",
+        "ja": "■本日1月1日(金)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります ■明日1月2日(土)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります ＞＞上原航路欠航時の上原港への行き方＜＜",
         "en": null
       },
       "departures": [
@@ -909,14 +919,24 @@
         "en": "Ishigaki–Hatoma"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-01T07:44:51+09:00",
+      "checkedAt": "2027-01-01T10:50:52+09:00",
       "announcedAt": null,
-      "forecast": [],
+      "forecast": [
+        {
+          "date": "2027-01-02",
+          "status": "suspended",
+          "statusRaw": "■明日1月2日(土)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
+          "note": null,
+          "decisionHint": null,
+          "confidence": "high",
+          "announcedAt": null
+        }
+      ],
       "status": "suspended",
       "statusRaw": "石垣発: ✕ ✕ / 鳩間発: ✕ ✕",
       "inferred": false,
       "note": {
-        "ja": "■本日1月1日(金)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
+        "ja": "■本日1月1日(金)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります ■明日1月2日(土)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
         "en": null
       },
       "departures": [
@@ -956,14 +976,24 @@
         "en": "Uehara–Hatoma"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-01T07:44:51+09:00",
+      "checkedAt": "2027-01-01T10:50:52+09:00",
       "announcedAt": null,
-      "forecast": [],
+      "forecast": [
+        {
+          "date": "2027-01-02",
+          "status": "suspended",
+          "statusRaw": "■明日1月2日(土)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
+          "note": null,
+          "decisionHint": null,
+          "confidence": "high",
+          "announcedAt": null
+        }
+      ],
       "status": "suspended",
       "statusRaw": "上原発: ✕ / 鳩間発: ✕",
       "inferred": false,
       "note": {
-        "ja": "■本日1月1日(金)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
+        "ja": "■本日1月1日(金)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります ■明日1月2日(土)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
         "en": null
       },
       "departures": [
@@ -992,9 +1022,9 @@
         "ja": "本部〜伊江島",
         "en": "Motobu–Iejima"
       },
-      "status": "operating",
-      "statusRaw": "本日（1/1）のフェリー運航：本部港発9時便までの運航とし、午後からの便については12時頃判断し、お知らせいたします。",
-      "inferred": true,
+      "status": "suspended",
+      "statusRaw": "本日（1/1）のフェリー運航：午後の便は欠航と決まりましたので、お知らせいたします。",
+      "inferred": false,
       "note": {
         "ja": "年末・年始運航（2026年12月31日~2027年1月3日)",
         "en": null
@@ -1012,7 +1042,7 @@
         }
       ],
       "sourceUrl": "https://www.iejima.org/",
-      "checkedAt": "2027-01-01T07:44:51+09:00",
+      "checkedAt": "2027-01-01T10:50:52+09:00",
       "announcedAt": null
     }
   ]
