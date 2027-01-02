@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T01:22:47+09:00",
-  "mode": "watch",
+  "generatedAt": "2027-01-02T11:06:17+09:00",
+  "mode": "normal",
   "routes": [
     {
       "id": "anei-taketomi",
@@ -17,17 +17,108 @@
         "en": "Ishigaki–Taketomi"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-02T01:22:47+09:00",
-      "announcedAt": "2027-01-01T15:44:00+09:00",
+      "checkedAt": "2027-01-02T11:06:17+09:00",
+      "announcedAt": "2027-01-02T05:47:00+09:00",
       "forecast": [],
-      "status": "unknown",
-      "statusRaw": "",
-      "inferred": true,
+      "status": "operating",
+      "statusRaw": "通常運航。",
+      "inferred": false,
       "note": {
-        "ja": "公開ページが前日以前の可能性があります。公式サイトでご確認ください。",
-        "en": "The published page may be from a previous day. Please check the official site."
+        "ja": "通常運航。",
+        "en": null
       },
-      "departures": []
+      "departures": [
+        {
+          "time": "07:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "09:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "10:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "11:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "12:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "―",
+          "label": "石垣発",
+          "status": "noservice"
+        },
+        {
+          "time": "15:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "16:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "17:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "07:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "09:20",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "10:20",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "11:20",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "12:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "14:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "15:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "16:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "17:50",
+          "label": "竹富発",
+          "status": "operating"
+        }
+      ]
     },
     {
       "id": "anei-kohama",
@@ -43,17 +134,58 @@
         "en": "Ishigaki–Kohama"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-02T01:22:47+09:00",
-      "announcedAt": "2027-01-01T15:44:00+09:00",
+      "checkedAt": "2027-01-02T11:06:17+09:00",
+      "announcedAt": "2027-01-02T05:47:00+09:00",
       "forecast": [],
-      "status": "unknown",
-      "statusRaw": "",
-      "inferred": true,
+      "status": "operating",
+      "statusRaw": "通常運航。",
+      "inferred": false,
       "note": {
-        "ja": "公開ページが前日以前の可能性があります。公式サイトでご確認ください。",
-        "en": "The published page may be from a previous day. Please check the official site."
+        "ja": "通常運航。",
+        "en": null
       },
-      "departures": []
+      "departures": [
+        {
+          "time": "09:40",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "11:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "14:50",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "16:20",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "10:20",
+          "label": "小浜発",
+          "status": "operating"
+        },
+        {
+          "time": "11:40",
+          "label": "小浜発",
+          "status": "operating"
+        },
+        {
+          "time": "15:30",
+          "label": "小浜発",
+          "status": "operating"
+        },
+        {
+          "time": "17:00",
+          "label": "小浜発",
+          "status": "operating"
+        }
+      ]
     },
     {
       "id": "anei-kuroshima",
@@ -69,17 +201,48 @@
         "en": "Ishigaki–Kuroshima"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-02T01:22:47+09:00",
-      "announcedAt": "2027-01-01T15:44:00+09:00",
+      "checkedAt": "2027-01-02T11:06:17+09:00",
+      "announcedAt": "2027-01-02T05:47:00+09:00",
       "forecast": [],
-      "status": "unknown",
-      "statusRaw": "",
-      "inferred": true,
+      "status": "operating",
+      "statusRaw": "通常運航。",
+      "inferred": false,
       "note": {
-        "ja": "公開ページが前日以前の可能性があります。公式サイトでご確認ください。",
-        "en": "The published page may be from a previous day. Please check the official site."
+        "ja": "通常運航。",
+        "en": null
       },
-      "departures": []
+      "departures": [
+        {
+          "time": "08:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "13:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "16:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "08:40",
+          "label": "黒島発",
+          "status": "operating"
+        },
+        {
+          "time": "14:10",
+          "label": "黒島発",
+          "status": "operating"
+        },
+        {
+          "time": "16:40",
+          "label": "黒島発",
+          "status": "operating"
+        }
+      ]
     },
     {
       "id": "anei-ohara",
@@ -95,17 +258,68 @@
         "en": "Ishigaki–Ohara"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-02T01:22:47+09:00",
-      "announcedAt": "2027-01-01T15:44:00+09:00",
+      "checkedAt": "2027-01-02T11:06:17+09:00",
+      "announcedAt": "2027-01-02T05:47:00+09:00",
       "forecast": [],
-      "status": "unknown",
-      "statusRaw": "",
-      "inferred": true,
+      "status": "operating",
+      "statusRaw": "通常運航。",
+      "inferred": false,
       "note": {
-        "ja": "公開ページが前日以前の可能性があります。公式サイトでご確認ください。",
-        "en": "The published page may be from a previous day. Please check the official site."
+        "ja": "通常運航。 busは、上原航路欠航時「大原港⇔上原・白浜方面」間の接続バスがある便になります。 接続バスの座席には限りがあり、ご希望の皆様をご案内出来ない場合がございますので予めご了承下さいますようお願い致します。 安栄観光西表島接続バスのご案内 大原港→上原港・白浜港へのご移動は竹富町貸切バスの運行もございます。詳しくはこちら",
+        "en": null
       },
-      "departures": []
+      "departures": [
+        {
+          "time": "07:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "08:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "13:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "16:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "―",
+          "label": "石垣発",
+          "status": "noservice"
+        },
+        {
+          "time": "08:30",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "09:30",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "14:00",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "17:00",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "―",
+          "label": "大原発",
+          "status": "noservice"
+        }
+      ]
     },
     {
       "id": "anei-uehara",
@@ -121,17 +335,58 @@
         "en": "Ishigaki–Uehara"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-02T01:22:47+09:00",
-      "announcedAt": "2027-01-01T15:44:00+09:00",
+      "checkedAt": "2027-01-02T11:06:17+09:00",
+      "announcedAt": "2027-01-02T05:47:00+09:00",
       "forecast": [],
-      "status": "unknown",
-      "statusRaw": "",
-      "inferred": true,
+      "status": "suspended",
+      "statusRaw": "海上時化の為、全便欠航。",
+      "inferred": false,
       "note": {
-        "ja": "公開ページが前日以前の可能性があります。公式サイトでご確認ください。",
-        "en": "The published page may be from a previous day. Please check the official site."
+        "ja": "海上時化の為、全便欠航。 【安栄観光ホームページより事前購入いただいていたお客様】 欠航の為、ご予約は自動キャンセル（払い戻し）となります。 大原航路へのご予約振替にはなりませんのでご注意ください。 大原港（接続バス利用で上原港へ移動される場合を含む）へご移動の際は改めて安栄観光カウンターで乗船券をご購入下さいますようお願いいたします。 船舶や接続バスの座席数には限りがございます。ご希望の皆様をご案内出来ない場合がございますので予めご了承下さいますようお願い致します。",
+        "en": null
       },
-      "departures": []
+      "departures": [
+        {
+          "time": "07:30",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "08:30",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "13:30",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "16:00",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "08:30",
+          "label": "上原発",
+          "status": "suspended"
+        },
+        {
+          "time": "09:30",
+          "label": "上原発",
+          "status": "suspended"
+        },
+        {
+          "time": "14:30",
+          "label": "上原発",
+          "status": "suspended"
+        },
+        {
+          "time": "17:15",
+          "label": "上原発",
+          "status": "suspended"
+        }
+      ]
     },
     {
       "id": "anei-hatoma",
@@ -147,17 +402,38 @@
         "en": "Ishigaki–Hatoma"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-02T01:22:47+09:00",
-      "announcedAt": "2027-01-01T15:44:00+09:00",
+      "checkedAt": "2027-01-02T11:06:17+09:00",
+      "announcedAt": "2027-01-02T05:47:00+09:00",
       "forecast": [],
-      "status": "unknown",
-      "statusRaw": "",
-      "inferred": true,
+      "status": "suspended",
+      "statusRaw": "海上時化の為、全便欠航。",
+      "inferred": false,
       "note": {
-        "ja": "公開ページが前日以前の可能性があります。公式サイトでご確認ください。",
-        "en": "The published page may be from a previous day. Please check the official site."
+        "ja": "海上時化の為、全便欠航。",
+        "en": null
       },
-      "departures": []
+      "departures": [
+        {
+          "time": "08:30",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "16:00",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "09:45",
+          "label": "鳩間発",
+          "status": "suspended"
+        },
+        {
+          "time": "16:55",
+          "label": "鳩間発",
+          "status": "suspended"
+        }
+      ]
     },
     {
       "id": "anei-hateruma",
@@ -173,17 +449,38 @@
         "en": "Ishigaki–Hateruma"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-02T01:22:47+09:00",
-      "announcedAt": "2027-01-01T15:44:00+09:00",
+      "checkedAt": "2027-01-02T11:06:17+09:00",
+      "announcedAt": "2027-01-02T05:47:00+09:00",
       "forecast": [],
-      "status": "unknown",
-      "statusRaw": "",
-      "inferred": true,
+      "status": "operating",
+      "statusRaw": "高速船、通常運航（全便「ぱいじま2」で運航）。",
+      "inferred": false,
       "note": {
-        "ja": "公開ページが前日以前の可能性があります。公式サイトでご確認ください。",
-        "en": "The published page may be from a previous day. Please check the official site."
+        "ja": "高速船、通常運航（全便「ぱいじま2」で運航）。 貨客船、「フェリーはてるま２」1/1（金）～1/4（月）は運休となります。",
+        "en": null
       },
-      "departures": []
+      "departures": [
+        {
+          "time": "08:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "14:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "09:50",
+          "label": "波照間発",
+          "status": "operating"
+        },
+        {
+          "time": "16:20",
+          "label": "波照間発",
+          "status": "operating"
+        }
+      ]
     },
     {
       "id": "ykf-taketomi",
@@ -199,17 +496,115 @@
         "en": "Ishigaki–Taketomi"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-02T01:22:47+09:00",
+      "checkedAt": "2027-01-02T11:06:17+09:00",
       "announcedAt": null,
       "forecast": [],
-      "status": "unknown",
-      "statusRaw": "",
-      "inferred": true,
-      "note": {
-        "ja": "公開ページが前日以前の可能性があります。公式サイトでご確認ください。",
-        "en": "The published page may be from a previous day. Please check the official site."
-      },
-      "departures": []
+      "status": "operating",
+      "statusRaw": "石垣発: ◯ ◯ ◯ ◯ ◯ ◯ ◯ ◯ ◯ ◯ / 竹富発: ◯ ◯ ◯ ◯ ◯ ◯ ◯ ◯ ◯ ◯",
+      "inferred": false,
+      "note": null,
+      "departures": [
+        {
+          "time": "07:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "07:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "08:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "08:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "09:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "09:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "10:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "10:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "11:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "11:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "13:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "13:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "14:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "14:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "15:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "15:50",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "16:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "16:20",
+          "label": "竹富発",
+          "status": "operating"
+        },
+        {
+          "time": "17:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "17:50",
+          "label": "竹富発",
+          "status": "operating"
+        }
+      ]
     },
     {
       "id": "ykf-kohama",
@@ -225,17 +620,75 @@
         "en": "Ishigaki–Kohama"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-02T01:22:47+09:00",
+      "checkedAt": "2027-01-02T11:06:17+09:00",
       "announcedAt": null,
       "forecast": [],
-      "status": "unknown",
-      "statusRaw": "",
-      "inferred": true,
-      "note": {
-        "ja": "公開ページが前日以前の可能性があります。公式サイトでご確認ください。",
-        "en": "The published page may be from a previous day. Please check the official site."
-      },
-      "departures": []
+      "status": "operating",
+      "statusRaw": "石垣発: ◯ ◯ ◯ ◯ ◯ ◯ / 小浜発: ◯ ◯ ◯ ◯ ◯ ◯",
+      "inferred": false,
+      "note": null,
+      "departures": [
+        {
+          "time": "07:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "08:10",
+          "label": "小浜発",
+          "status": "operating"
+        },
+        {
+          "time": "09:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "09:40",
+          "label": "小浜発",
+          "status": "operating"
+        },
+        {
+          "time": "10:15",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "10:55",
+          "label": "小浜発",
+          "status": "operating"
+        },
+        {
+          "time": "14:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "14:40",
+          "label": "小浜発",
+          "status": "operating"
+        },
+        {
+          "time": "16:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "16:40",
+          "label": "小浜発",
+          "status": "operating"
+        },
+        {
+          "time": "17:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "17:40",
+          "label": "小浜発",
+          "status": "operating"
+        }
+      ]
     },
     {
       "id": "ykf-kuroshima",
@@ -251,17 +704,45 @@
         "en": "Ishigaki–Kuroshima"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-02T01:22:47+09:00",
+      "checkedAt": "2027-01-02T11:06:17+09:00",
       "announcedAt": null,
       "forecast": [],
-      "status": "unknown",
-      "statusRaw": "",
-      "inferred": true,
-      "note": {
-        "ja": "公開ページが前日以前の可能性があります。公式サイトでご確認ください。",
-        "en": "The published page may be from a previous day. Please check the official site."
-      },
-      "departures": []
+      "status": "operating",
+      "statusRaw": "石垣発: ◯ ◯ ◯ / 黒島発: ◯ ◯ ◯",
+      "inferred": false,
+      "note": null,
+      "departures": [
+        {
+          "time": "08:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "09:10",
+          "label": "黒島発",
+          "status": "operating"
+        },
+        {
+          "time": "11:45",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "12:25",
+          "label": "黒島発",
+          "status": "operating"
+        },
+        {
+          "time": "16:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "17:10",
+          "label": "黒島発",
+          "status": "operating"
+        }
+      ]
     },
     {
       "id": "ykf-ohara",
@@ -277,17 +758,75 @@
         "en": "Ishigaki–Ohara"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-02T01:22:47+09:00",
+      "checkedAt": "2027-01-02T11:06:17+09:00",
       "announcedAt": null,
       "forecast": [],
-      "status": "unknown",
-      "statusRaw": "",
-      "inferred": true,
-      "note": {
-        "ja": "公開ページが前日以前の可能性があります。公式サイトでご確認ください。",
-        "en": "The published page may be from a previous day. Please check the official site."
-      },
-      "departures": []
+      "status": "operating",
+      "statusRaw": "石垣発: ◯ ◯ ◯ ◯ ◯ ◯ / 大原発: ◯ ◯ ◯ ◯ ◯ ◯",
+      "inferred": false,
+      "note": null,
+      "departures": [
+        {
+          "time": "07:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "08:30",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "09:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "10:00",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "10:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "11:30",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "14:00",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "15:00",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "15:30",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "16:30",
+          "label": "大原発",
+          "status": "operating"
+        },
+        {
+          "time": "16:10",
+          "label": "石垣発",
+          "status": "operating"
+        },
+        {
+          "time": "17:10",
+          "label": "大原発",
+          "status": "operating"
+        }
+      ]
     },
     {
       "id": "ykf-uehara",
@@ -303,17 +842,68 @@
         "en": "Ishigaki–Uehara"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-02T01:22:47+09:00",
+      "checkedAt": "2027-01-02T11:06:17+09:00",
       "announcedAt": null,
-      "forecast": [],
-      "status": "unknown",
-      "statusRaw": "",
-      "inferred": true,
+      "forecast": [
+        {
+          "date": "2027-01-03",
+          "status": "suspended",
+          "statusRaw": "■明日1月3日(日)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
+          "note": null,
+          "decisionHint": null,
+          "confidence": "high",
+          "announcedAt": null
+        }
+      ],
+      "status": "suspended",
+      "statusRaw": "石垣発: ✕ ✕ ✕ ✕ / 上原発: ✕ ✕ ✕ ✕",
+      "inferred": false,
       "note": {
-        "ja": "公開ページが前日以前の可能性があります。公式サイトでご確認ください。",
-        "en": "The published page may be from a previous day. Please check the official site."
+        "ja": "■本日1月2日(土)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります ■明日1月3日(日)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります ＞＞上原航路欠航時の上原港への行き方＜＜",
+        "en": null
       },
-      "departures": []
+      "departures": [
+        {
+          "time": "08:00",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "09:00",
+          "label": "上原発",
+          "status": "suspended"
+        },
+        {
+          "time": "11:00",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "12:00",
+          "label": "上原発",
+          "status": "suspended"
+        },
+        {
+          "time": "13:30",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "14:30",
+          "label": "上原発",
+          "status": "suspended"
+        },
+        {
+          "time": "15:45",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "17:05",
+          "label": "上原発",
+          "status": "suspended"
+        }
+      ]
     },
     {
       "id": "ykf-hatoma",
@@ -329,17 +919,48 @@
         "en": "Ishigaki–Hatoma"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-02T01:22:47+09:00",
+      "checkedAt": "2027-01-02T11:06:17+09:00",
       "announcedAt": null,
-      "forecast": [],
-      "status": "unknown",
-      "statusRaw": "",
-      "inferred": true,
+      "forecast": [
+        {
+          "date": "2027-01-03",
+          "status": "suspended",
+          "statusRaw": "■明日1月3日(日)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
+          "note": null,
+          "decisionHint": null,
+          "confidence": "high",
+          "announcedAt": null
+        }
+      ],
+      "status": "suspended",
+      "statusRaw": "石垣発: ✕ ✕ / 鳩間発: ✕ ✕",
+      "inferred": false,
       "note": {
-        "ja": "公開ページが前日以前の可能性があります。公式サイトでご確認ください。",
-        "en": "The published page may be from a previous day. Please check the official site."
+        "ja": "■本日1月2日(土)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります ■明日1月3日(日)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
+        "en": null
       },
-      "departures": []
+      "departures": [
+        {
+          "time": "08:00",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "09:20",
+          "label": "鳩間発",
+          "status": "suspended"
+        },
+        {
+          "time": "15:45",
+          "label": "石垣発",
+          "status": "suspended"
+        },
+        {
+          "time": "16:40",
+          "label": "鳩間発",
+          "status": "suspended"
+        }
+      ]
     },
     {
       "id": "ykf-uehara-hatoma",
@@ -355,17 +976,38 @@
         "en": "Uehara–Hatoma"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-02T01:22:47+09:00",
+      "checkedAt": "2027-01-02T11:06:17+09:00",
       "announcedAt": null,
-      "forecast": [],
-      "status": "unknown",
-      "statusRaw": "",
-      "inferred": true,
+      "forecast": [
+        {
+          "date": "2027-01-03",
+          "status": "suspended",
+          "statusRaw": "■明日1月3日(日)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
+          "note": null,
+          "decisionHint": null,
+          "confidence": "high",
+          "announcedAt": null
+        }
+      ],
+      "status": "suspended",
+      "statusRaw": "上原発: ✕ / 鳩間発: ✕",
+      "inferred": false,
       "note": {
-        "ja": "公開ページが前日以前の可能性があります。公式サイトでご確認ください。",
-        "en": "The published page may be from a previous day. Please check the official site."
+        "ja": "■本日1月2日(土)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります ■明日1月3日(日)の運航予定■西表島上原・鳩間島航路は海上シケの為、欠航となります",
+        "en": null
       },
-      "departures": []
+      "departures": [
+        {
+          "time": "09:00",
+          "label": "上原発",
+          "status": "suspended"
+        },
+        {
+          "time": "16:40",
+          "label": "鳩間発",
+          "status": "suspended"
+        }
+      ]
     },
     {
       "id": "iejima",
@@ -381,7 +1023,7 @@
         "en": "Motobu–Iejima"
       },
       "status": "operating",
-      "statusRaw": "",
+      "statusRaw": "本日のフェリー運航：年末年始運航（8航海）",
       "inferred": true,
       "note": {
         "ja": "年末・年始運航（2026年12月31日~2027年1月3日)",
@@ -400,7 +1042,7 @@
         }
       ],
       "sourceUrl": "https://www.iejima.org/",
-      "checkedAt": "2027-01-02T01:22:47+09:00",
+      "checkedAt": "2027-01-02T11:06:17+09:00",
       "announcedAt": null
     }
   ]
