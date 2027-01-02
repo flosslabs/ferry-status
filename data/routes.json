@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T11:06:17+09:00",
-  "mode": "normal",
+  "generatedAt": "2027-01-02T12:52:53+09:00",
+  "mode": "watch",
   "routes": [
     {
       "id": "anei-taketomi",
@@ -17,8 +17,8 @@
         "en": "Ishigaki–Taketomi"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-02T11:06:17+09:00",
-      "announcedAt": "2027-01-02T05:47:00+09:00",
+      "checkedAt": "2027-01-02T12:52:53+09:00",
+      "announcedAt": "2027-01-02T12:33:00+09:00",
       "forecast": [],
       "status": "operating",
       "statusRaw": "通常運航。",
@@ -134,8 +134,8 @@
         "en": "Ishigaki–Kohama"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-02T11:06:17+09:00",
-      "announcedAt": "2027-01-02T05:47:00+09:00",
+      "checkedAt": "2027-01-02T12:52:53+09:00",
+      "announcedAt": "2027-01-02T12:33:00+09:00",
       "forecast": [],
       "status": "operating",
       "statusRaw": "通常運航。",
@@ -201,8 +201,8 @@
         "en": "Ishigaki–Kuroshima"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-02T11:06:17+09:00",
-      "announcedAt": "2027-01-02T05:47:00+09:00",
+      "checkedAt": "2027-01-02T12:52:53+09:00",
+      "announcedAt": "2027-01-02T12:33:00+09:00",
       "forecast": [],
       "status": "operating",
       "statusRaw": "通常運航。",
@@ -258,8 +258,8 @@
         "en": "Ishigaki–Ohara"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-02T11:06:17+09:00",
-      "announcedAt": "2027-01-02T05:47:00+09:00",
+      "checkedAt": "2027-01-02T12:52:53+09:00",
+      "announcedAt": "2027-01-02T12:33:00+09:00",
       "forecast": [],
       "status": "operating",
       "statusRaw": "通常運航。",
@@ -335,8 +335,8 @@
         "en": "Ishigaki–Uehara"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-02T11:06:17+09:00",
-      "announcedAt": "2027-01-02T05:47:00+09:00",
+      "checkedAt": "2027-01-02T12:52:53+09:00",
+      "announcedAt": "2027-01-02T12:33:00+09:00",
       "forecast": [],
       "status": "suspended",
       "statusRaw": "海上時化の為、全便欠航。",
@@ -402,8 +402,8 @@
         "en": "Ishigaki–Hatoma"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-02T11:06:17+09:00",
-      "announcedAt": "2027-01-02T05:47:00+09:00",
+      "checkedAt": "2027-01-02T12:52:53+09:00",
+      "announcedAt": "2027-01-02T12:33:00+09:00",
       "forecast": [],
       "status": "suspended",
       "statusRaw": "海上時化の為、全便欠航。",
@@ -449,8 +449,8 @@
         "en": "Ishigaki–Hateruma"
       },
       "sourceUrl": "https://aneikankou.co.jp/condition",
-      "checkedAt": "2027-01-02T11:06:17+09:00",
-      "announcedAt": "2027-01-02T05:47:00+09:00",
+      "checkedAt": "2027-01-02T12:52:53+09:00",
+      "announcedAt": "2027-01-02T12:33:00+09:00",
       "forecast": [],
       "status": "operating",
       "statusRaw": "高速船、通常運航（全便「ぱいじま2」で運航）。",
@@ -496,7 +496,7 @@
         "en": "Ishigaki–Taketomi"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-02T11:06:17+09:00",
+      "checkedAt": "2027-01-02T12:52:53+09:00",
       "announcedAt": null,
       "forecast": [],
       "status": "operating",
@@ -620,7 +620,7 @@
         "en": "Ishigaki–Kohama"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-02T11:06:17+09:00",
+      "checkedAt": "2027-01-02T12:52:53+09:00",
       "announcedAt": null,
       "forecast": [],
       "status": "operating",
@@ -704,7 +704,7 @@
         "en": "Ishigaki–Kuroshima"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-02T11:06:17+09:00",
+      "checkedAt": "2027-01-02T12:52:53+09:00",
       "announcedAt": null,
       "forecast": [],
       "status": "operating",
@@ -758,7 +758,7 @@
         "en": "Ishigaki–Ohara"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-02T11:06:17+09:00",
+      "checkedAt": "2027-01-02T12:52:53+09:00",
       "announcedAt": null,
       "forecast": [],
       "status": "operating",
@@ -842,7 +842,7 @@
         "en": "Ishigaki–Uehara"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-02T11:06:17+09:00",
+      "checkedAt": "2027-01-02T12:52:53+09:00",
       "announcedAt": null,
       "forecast": [
         {
@@ -919,7 +919,7 @@
         "en": "Ishigaki–Hatoma"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-02T11:06:17+09:00",
+      "checkedAt": "2027-01-02T12:52:53+09:00",
       "announcedAt": null,
       "forecast": [
         {
@@ -976,7 +976,7 @@
         "en": "Uehara–Hatoma"
       },
       "sourceUrl": "http://yaeyama.co.jp/operation.html",
-      "checkedAt": "2027-01-02T11:06:17+09:00",
+      "checkedAt": "2027-01-02T12:52:53+09:00",
       "announcedAt": null,
       "forecast": [
         {
@@ -1042,7 +1042,7 @@
         }
       ],
       "sourceUrl": "https://www.iejima.org/",
-      "checkedAt": "2027-01-02T11:06:17+09:00",
+      "checkedAt": "2027-01-02T12:52:53+09:00",
       "announcedAt": null
     }
   ]
